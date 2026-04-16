@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@700,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Otto Compliance: Soft Sage & Cream (Clean, Thoughtful & Peaceful) */
+  --color-brand-bg-start: #26302B;
+  --color-brand-bg-end: #34413C;
+  --color-brand-accent-start: #6B8A7E; /* muted sage */
+  --color-brand-accent-end: #B8C9B8;   /* light sage glow */
+  --color-brand-card: #F2F0EB;        /* warm sage cream */
+  --color-brand-text-main: #F2F0EB;
+  --color-brand-text-muted: #B8C9B8;
+  --color-brand-text-on-card: #26302B;
+  
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Satoshi", "Inter", system-ui, sans-serif;
+  
+  --radius-4xl: 2rem;
+  --shadow-premium: 0 30px 60px -12px rgba(0, 0, 0, 0.5), 0 18px 36px -18px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 20px rgba(107, 138, 126, 0.2);
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg-end text-brand-text-muted font-sans antialiased;
+    background: radial-gradient(circle at top right, var(--color-brand-bg-start) 0%, var(--color-brand-bg-end) 100%);
+    background-attachment: fixed;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-display text-brand-text-main font-black tracking-tight;
+  }
+}
+
+@layer utilities {
+  .anti-gravity {
+    animation: complianceFloat 6s ease-in-out infinite;
+  }
+}
+
+@keyframes complianceFloat {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-12px); }
+}
+
+@layer components {
+  .btn-premium {
+    @apply px-10 py-5 rounded-full font-black text-[#26302B] uppercase tracking-widest text-xs
+           transition-all duration-500 shadow-premium hover:shadow-glow
+           hover:scale-[1.05] active:scale-[0.98];
+    background: linear-gradient(90deg, var(--color-brand-accent-start) 0%, var(--color-brand-accent-end) 100%);
+  }
+  
+  .card-elite {
+    @apply bg-brand-card rounded-4xl p-10 border border-black/5 
+           hover:bg-white hover:border-brand-accent-end/20 hover:-translate-y-4
+           transition-all duration-700 shadow-premium text-brand-text-on-card;
+  }
+
+  .card-elite h1, .card-elite h2, .card-elite h3, .card-elite h4 {
+    @apply text-brand-text-on-card;
+  }
+
+  .nav-link-premium {
+    @apply text-sm font-bold uppercase tracking-widest text-white/60 hover:text-white transition-all duration-300;
+  }
+
+  .glass-dark {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+
+  .text-glow-white {
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  }
+}
+
+
