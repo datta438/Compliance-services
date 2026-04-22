@@ -1,0 +1,104 @@
+{
+  "brand": { "name": "Otto", "suffix": "Compliance", "badge": "PRO" },
+  "nav": {
+    "links": [
+      { "label": "Services", "id": "services" },
+      { "label": "Why Us", "id": "why-us" },
+      { "label": "Process", "id": "process" },
+      { "label": "FAQ", "id": "faq" }
+    ],
+    "cta": "Get Started"
+  },
+  "hero": {
+    "pill": "Expert Statutory Partner",
+    "title": "Statutory Compliance,",
+    "subtitle": "Made",
+    "highlight": "Calm & Simple.",
+    "description": "Stay fully compliant without the stress or last-minute panic. We handle all filings, deadlines, and regulatory requirements so you can focus on growing your business — with zero penalties guaranteed.",
+    "ctaPrimary": "Get Compliance Support",
+    "ctaSecondary": "View Process",
+    "trustBar": [
+      { "icon": "Shield", "label": "100% Compliant" },
+      { "icon": "Clock", "label": "On-Time Tracking" },
+      { "icon": "Users", "label": "5000+ Clients" },
+      { "icon": "Lock", "label": "Bank-Grade Privacy" }
+    ]
+  },
+  "statsBand": [
+    { "prefix": "", "value": "5000", "suffix": "+", "label": "Satisfied Clients" },
+    { "prefix": "", "value": "10", "suffix": "", "label": "Countries Served" },
+    { "prefix": "", "value": "100", "suffix": "%", "label": "On-Time Filings" },
+    { "prefix": "₹", "value": "0", "suffix": "", "label": "Penalties Levied" }
+  ],
+  "services": {
+    "label": "What We Do",
+    "title": "Services we",
+    "titleGradient": "Provide",
+    "description": "Choose who you are. We’ll keep you compliant and stress-free.",
+    "groups": [
+      { "title": "Individuals", "audience": "Salaried | Freelancers | Consultants", "items": ["Income Tax Compliance", "TDS Deduction", "Professional Tax Registration"] },
+      { "title": "Businesses & Organisations", "audience": "Startups, companies, firms, HUFs", "items": ["GST Compliance & Returns", "TDS / TCS Compliance", "Labour Law Compliance", "ROC Filings"] },
+      { "title": "NRIs & International", "audience": "Non-Resident Indians and cross-border", "items": ["FEMA Compliance", "Foreign Remittance", "Cross-border Reporting"] }
+    ]
+  },
+  "whyUs": {
+    "label": "Why Otto Compliance",
+    "title": "Compliance Should Feel",
+    "titleAccent": "Calm",
+    "subtitle": ", Not Overwhelming.",
+    "description": "Compliance isn't just about avoiding fines; it's about peace of mind. Our approach focuses on clarity and care.",
+    "benefits": [
+      { "icon": "Clock", "title": "Consistency", "desc": "Steady filings with no last-minute scrambling." },
+      { "icon": "Search", "title": "Clarity", "desc": "Updates and guidance in plain language." },
+      { "icon": "Heart", "title": "Care", "desc": "Attention to details across your scope." },
+      { "icon": "Zap", "title": "Support", "desc": "Help when questions come up." }
+    ]
+  },
+  "process": {
+    "label": "How It Works",
+    "title": "Stress-Free Compliance",
+    "titleGradient": "in 4 Simple Steps",
+    "description": "A clear, predictable approach to your statutory filings.",
+    "steps": [
+      { "n": "01", "title": "We Understand Your Requirements", "desc": "We review your current requirements and documents.", "icon": "FileText" },
+      { "n": "02", "title": "We Build a Clear, Realistic Plan", "desc": "We map scope, deadlines, and the right workflow.", "icon": "Search" },
+      { "n": "03", "title": "Timely & Accurate Submissions", "desc": "Timely submissions with careful checks.", "icon": "CheckCircle" },
+      { "n": "04", "title": "Ongoing Guidance & Peace of Mind", "desc": "Ongoing guidance when changes happen.", "icon": "BarChart3" }
+    ]
+  },
+  "faq": {
+    "label": "Common Questions",
+    "title": "Everything You Need",
+    "titleAccent": "to Know",
+    "items": [
+      { "q": "How do we get started?", "a": "You share your current compliance requirements and documents. We then review gaps and outline a clear, calm plan for ongoing filings." },
+      { "q": "Do you help with deadlines and tracking?", "a": "Yes. We track key dates and keep your filing cadence steady, so you are not managing compliance at the last minute." },
+      { "q": "What documents are typically needed?", "a": "Most engagements start with basic registration details and relevant filings. We’ll guide you on what’s required for your specific scope." },
+      { "q": "Is there ongoing support?", "a": "Ongoing support is part of the engagement. You can ask questions when something changes, and we help keep your compliance aligned." }
+    ]
+  },
+  "contact": {
+    "label": "Reach Out",
+    "title": "Let’s Make Your Compliance",
+    "titleGradient": "Simple",
+    "titleSuffix": "",
+    "description": "Get Expert Compliance Support tailored to your needs.",
+    "items": [
+      { "icon": "Phone", "label": "Call / WhatsApp", "value": "+91 98765 43210" },
+      { "icon": "Mail", "label": "Email", "value": "compliance@ottocompliance.in" },
+      { "icon": "MapPin", "label": "Office", "value": "Level 4, Chancery Chambers, New Delhi" }
+    ],
+    "form": {
+      "title": "Get in Touch",
+      "placeholders": { "name": "Full Name", "phone": "Phone Number", "email": "Email Address" },
+      "cta": "Send Message",
+      "successTitle": "Request Received!",
+      "successMsg": "Our team will contact you shortly."
+    }
+  },
+  "footer": {
+    "description": "Expert Statutory Partner providing comprehensive compliance and regulatory services.",
+    "disclaimer": "Information on this website is for general awareness only and does not constitute personalized advisory.",
+    "links": { "services": ["Income Tax", "GST Compliance", "Labour Laws", "Secretarial & ROC"] }
+  }
+}
